@@ -1,4 +1,4 @@
-### Welcome! I'm Carlos Stefan, but everyone calls me Stefan, I'm a Systems Analyst, technology lover and a lifelong learner. 💻
+### Welcome!. 💻
 
 <div style="display: inline_black">
   <img src="https://media1.tenor.com/m/hWVqJl31yA8AAAAC/web-webdevelopper.gif">
