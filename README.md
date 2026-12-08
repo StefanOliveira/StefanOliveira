@@ -1,4 +1,4 @@
-### Welcome!. 💻
+### Welcome! 💻
 
 <div style="display: inline_black">
   <img src="https://media1.tenor.com/m/hWVqJl31yA8AAAAC/web-webdevelopper.gif">
