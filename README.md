@@ -4,7 +4,7 @@
   <img src="https://media1.tenor.com/m/hWVqJl31yA8AAAAC/web-webdevelopper.gif" alt="Coding animation" width="320" />
 </p>
 
-Sou **Especialista de Sistemas (IT Systems Business Partner)** com **+12 anos de experiência em TI** — transformando processos manuais em fluxos automatizados e conectando **ERP (Oracle NetSuite)**, **Node.js & APIs REST**, **n8n**, **Cloud (AWS / Azure)**, **Atlassian (Jira / JSM)** e **Inteligência Artificial Aplicada**. *So let's code!*
+Sou **Especialista de Sistemas (IT Systems Business Partner)** com **+12 anos de experiência em TI** — transformando processos manuais em fluxos automatizados, customizando **ERP (Oracle NetSuite)** e conectando **Node.js & APIs REST**, **n8n**, **Cloud (AWS / Azure)**, **Atlassian (Jira / JSM)** e **Inteligência Artificial Aplicada**. *So let's code!*
 
 Feel free to contact me and/or follow:
 
@@ -67,7 +67,7 @@ Feel free to contact me and/or follow:
     <td>
       <strong>Systems Specialist (IT Systems Business Partner)</strong><br/>
       <a href="https://www.sensedia.com/" target="_blank"><strong>Sensedia</strong></a> • Full-time (Abr 2022 – Atual)<br/>
-      <sub>Automação & Integrações (<code>n8n</code>, <code>Node.js</code>, <code>APIs REST</code>) · <code>Oracle NetSuite (SuiteScript)</code> · <code>Jira / JSM / Confluence</code> · Governança de IA · <code>AWS</code> & <code>FortiGate</code></sub>
+      <sub>Customização <code>Oracle NetSuite (SuiteScript)</code> · Automação & Integrações (<code>n8n</code>, <code>Node.js</code>, <code>APIs REST</code>) · <code>Jira / JSM / Confluence</code> · Governança de IA · <code>AWS</code> & <code>FortiGate</code></sub>
     </td>
   </tr>
   <tr>
